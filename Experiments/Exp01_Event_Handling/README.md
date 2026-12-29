@@ -1,0 +1,1 @@
+Run: `node index.js`. The output demonstrates custom events, simulated UI events, and event-loop scheduling. The relative order of `setTimeout` and `setImmediate` can vary depending on execution context.
